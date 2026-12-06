@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ChatWeb.Api/ChatWeb.Api.csproj" />
+    <Project Path="src/ChatWeb.Application/ChatWeb.Application.csproj" />
+    <Project Path="src/ChatWeb.Domain/ChatWeb.Domain.csproj" />
+    <Project Path="src/ChatWeb.Infrastructure/ChatWeb.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ChatWeb.UnitTests/ChatWeb.UnitTests.csproj" />
+  </Folder>
+</Solution>

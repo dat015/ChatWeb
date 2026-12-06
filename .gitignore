@@ -1,0 +1,25 @@
+# .NET
+bin/
+obj/
+*.user
+.vs/
+TestResults/
+
+# Node / Vite
+node_modules/
+dist/
+
+# Editors & OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+Thumbs.db
+.DS_Store
+
+# Secrets & local data (bí mật dùng dotnet user-secrets, không commit)
+*.env
+.env.*
+appsettings.*.local.json
+*.local.md
+*.dump
+backup.log

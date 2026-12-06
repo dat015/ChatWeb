@@ -1,0 +1,11 @@
+<Project>
+  <!-- Cấu hình chung cho mọi project: tránh lặp lại trong từng .csproj -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <!-- Lỗi null-reference là bug thật: biến thành lỗi biên dịch -->
+    <WarningsAsErrors>nullable</WarningsAsErrors>
+  </PropertyGroup>
+</Project>
